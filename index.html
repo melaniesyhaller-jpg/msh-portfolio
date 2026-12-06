@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melanie Sy Haller</title>
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta name="description" content="Melanie Sy Haller is a Chinese-Filipina artist based in New York, working in large-scale abstract figurative drawing and ceramics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#F1F1EE;      /* gesso */
+  --paper:#FAFAF8;
+  --ink:#1C1B19;         /* charcoal */
+  --graphite:#67635D;
+  --rule:#D6D3CD;
+  --accent:#8C2F28;      /* copper-red glaze */
+  --shade:rgba(28,27,25,.06);
+  --lb:rgba(241,241,238,.97);
+  --display:"Gloock", "Bodoni 72", "Didot", Georgia, serif;
+  --body:"Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --gutter:clamp(16px, 4vw, 56px);
+  --max:1320px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#141413; --paper:#1C1B1A; --ink:#ECE9E4; --graphite:#A29D96;
+    --rule:#34322F; --accent:#D57A70; --shade:rgba(0,0,0,.25); --lb:rgba(20,20,19,.97);
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#141413; --paper:#1C1B1A; --ink:#ECE9E4; --graphite:#A29D96;
+  --rule:#34322F; --accent:#D57A70; --shade:rgba(0,0,0,.25); --lb:rgba(20,20,19,.97);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{background:var(--ground);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--ground);padding:8px 12px;z-index:50}
+.skip:focus{left:16px}
+
+/* header */
+.site-head{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px 32px;flex-wrap:wrap;
+  padding:14px var(--gutter);background:color-mix(in srgb, var(--ground) 92%, transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.wordmark{font-family:var(--display);font-size:1.25rem;text-decoration:none;white-space:nowrap}
+.site-head ul{list-style:none;margin:0;padding:0;display:flex;gap:4px 22px;flex-wrap:wrap}
+.site-head nav a{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--graphite);padding:4px 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.site-head nav a:hover{color:var(--ink);border-color:var(--accent)}
+
+main{padding-inline:var(--gutter)}
+main > section{max-width:var(--max);margin-inline:auto}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:end;padding-block:clamp(40px,7vw,96px) clamp(48px,7vw,96px)}
+.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--graphite);display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.hero h1{font-size:clamp(3.4rem,9vw,8.4rem);line-height:.9;margin-block:22px 28px;letter-spacing:-.025em}
+.lede{font-size:clamp(1.05rem,1.4vw,1.2rem);max-width:34ch;color:var(--graphite)}
+.ctas{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-top:32px}
+.cta{display:inline-flex;gap:10px;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:4px}
+.cta:hover{border-color:var(--accent);color:var(--accent)}
+.hero-art{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));grid-template-areas:"a a b" "a a c" "d e f";gap:12px;aspect-ratio:1/1;max-width:100%}
+.hero-art figure{margin:0;overflow:hidden;background:var(--paper);min-height:0}
+.hero-art img,.hero-art video{display:block;width:100%;height:100%;object-fit:cover}
+.ha{grid-area:a}.hb{grid-area:b}.hc{grid-area:c}.hd{grid-area:d}.he{grid-area:e}.hf{grid-area:f}
+.hb img{object-position:50% 45%}
+.hc video{object-position:50% 45%}
+.he img{object-position:50% 68%}
+.hf img{object-position:50% 50%}
+
+/* gallery index */
+.index{padding-block:clamp(40px,6vw,72px);border-top:1px solid var(--rule)}
+.index-h{font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--graphite);margin-bottom:24px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.tile{text-decoration:none;display:grid;gap:4px}
+.tile img{aspect-ratio:4/5;width:100%;object-fit:cover;margin-bottom:10px;transition:opacity .25s}
+.tile:hover img{opacity:.86}
+.tile-name{font-family:var(--display);font-size:1.6rem;line-height:1.1}
+.tile:hover .tile-name{color:var(--accent)}
+.tile-media{font-family:var(--mono);font-size:.72rem;color:var(--graphite);letter-spacing:.02em}
+
+/* galleries */
+.gallery{padding-block:clamp(56px,8vw,112px);border-top:1px solid var(--rule)}
+.gallery-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 48px;align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.gallery-head h2{font-size:clamp(3rem,7vw,6rem);line-height:.95}
+.label{margin:0;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:6px 36px;font-family:var(--mono);font-size:.75rem}
+.label dt{color:var(--graphite);text-transform:uppercase;letter-spacing:.12em;font-size:.68rem}
+.label dd{margin:2px 0 0}
+.gallery-text{grid-column:2;max-width:56ch;color:var(--graphite)}
+.rows{display:flex;flex-wrap:wrap;gap:clamp(14px,2vw,28px)}
+.work{flex:var(--r) 1 calc(var(--r) * var(--h, 260px));max-width:calc(var(--r) * var(--h, 260px) * 1.3);margin:0;min-width:0}
+.work-open{all:unset;display:block;cursor:zoom-in;width:100%;background:var(--paper)}
+.work-open:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.work img{width:100%;height:auto;aspect-ratio:var(--r);object-fit:cover;transition:opacity .25s}
+.work-video video{display:block;width:100%;height:auto;aspect-ratio:var(--r);object-fit:cover;background:var(--paper)}
+.work-video{position:relative}
+.work-video::after{content:"Rotating";position:absolute;top:10px;left:10px;font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ground);background:color-mix(in srgb, var(--ink) 72%, transparent);padding:4px 8px}
+.work-open:hover img{opacity:.88}
+.work-open{position:relative}
+.views{position:absolute;right:8px;bottom:8px;font-family:var(--mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ground);background:color-mix(in srgb, var(--ink) 68%, transparent);padding:4px 7px;pointer-events:none}
+.work figcaption,.lb-cap{display:flex;flex-direction:column;gap:1px;margin-top:10px}
+.work .t,.lb-cap .t{font-size:.92rem;font-style:italic}
+.work .m,.lb-cap .m{font-family:var(--mono);font-size:.7rem;color:var(--graphite)}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);padding-block:clamp(56px,8vw,112px);border-top:1px solid var(--rule)}
+.about h2{font-size:clamp(2.6rem,5vw,4.2rem);line-height:1;margin-bottom:28px}
+.portrait{margin:0 0 26px;max-width:220px}
+.portrait img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;filter:grayscale(1) contrast(1.04);transition:filter .4s}
+.portrait:hover img{filter:none}
+.bio{font-size:1.15rem;line-height:1.55;max-width:40ch}
+.facts{margin:36px 0 0;display:grid;gap:0}
+.facts div{display:grid;grid-template-columns:minmax(0,11rem) minmax(0,1fr);gap:16px;padding-block:12px;border-top:1px solid var(--rule)}
+.facts div:last-child{border-bottom:1px solid var(--rule)}
+.facts dt{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--graphite);padding-top:3px}
+.facts dd{margin:0;font-size:.95rem}
+.statement{align-self:start;padding-top:clamp(0px,1vw,12px)}
+.statement h3{font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--graphite);margin-bottom:22px}
+.statement p{max-width:62ch;margin-bottom:1.1em}
+.statement p:first-of-type{font-family:var(--display);font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.25;margin-bottom:.8em}
+
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);padding-block:clamp(56px,8vw,112px);border-top:1px solid var(--rule)}
+.contact h2{font-size:clamp(2.6rem,5vw,4.2rem);line-height:1;margin-bottom:20px}
+.contact-intro p{color:var(--graphite);max-width:36ch}
+.email{margin-top:20px!important}
+.email a{font-family:var(--mono);font-size:.95rem;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:2px;word-break:break-all}
+.email a:hover{color:var(--accent)}
+.form{display:grid;gap:20px}
+.field{display:grid;gap:6px}
+.field label{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--graphite)}
+.field input,.field textarea{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:0;padding:12px 14px;width:100%;transition:border-color .2s}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--ink)}
+.field textarea{resize:vertical;min-height:130px}
+.form-foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.send{font:inherit;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:var(--ground);border:0;padding:14px 22px;cursor:pointer;transition:background .2s}
+.send:hover{background:var(--accent)}
+.hint{font-size:.85rem;color:var(--graphite)}
+.hint.err{color:var(--accent)}
+
+.site-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:28px var(--gutter);border-top:1px solid var(--rule);font-family:var(--mono);font-size:.7rem;color:var(--graphite)}
+
+/* lightbox */
+.lightbox{border:0;padding:0;margin:0;width:100vw;height:100vh;max-width:100vw;max-height:100vh;background:var(--lb);color:var(--ink)}
+.lightbox::backdrop{background:var(--lb)}
+.lb-inner{height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;padding:clamp(16px,3vw,40px)}
+#lb-img{max-width:100%;max-height:100%;margin:auto;object-fit:contain;min-height:0}
+.lb-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px;padding-top:16px;max-width:var(--max);width:100%;margin-inline:auto}
+.lb-controls{display:flex;align-items:center;gap:8px}
+.lb-controls button{font:inherit;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;background:none;color:var(--ink);border:1px solid var(--rule);padding:8px 14px;cursor:pointer}
+.lb-controls button:hover{border-color:var(--ink)}
+.lb-count{font-family:var(--mono);font-size:.72rem;color:var(--graphite);min-width:4.5em;text-align:center;font-variant-numeric:tabular-nums}
+
+.kiso{margin-top:36px;padding-top:24px;border-top:1px solid var(--rule);display:grid;gap:12px;max-width:44ch}
+.kiso .eyebrow{margin:0}
+.kiso p{color:var(--graphite)}
+.kiso p a,.kiso-line a{color:var(--ink);border-bottom:1px solid var(--accent);text-decoration:none;padding-bottom:2px}
+.kiso p a:hover,.kiso-line a:hover{color:var(--accent)}
+.kiso-btn{justify-self:start;display:inline-flex;gap:8px;align-items:center;margin-top:4px;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);padding:12px 20px;transition:background .2s,color .2s}
+.kiso-btn:hover{background:var(--ink);color:var(--ground)}
+.kiso-line{margin-top:18px;color:var(--graphite)}
+
+/* responsive */
+@media (max-width: 900px){
+  .hero{grid-template-columns:1fr;align-items:start}
+  .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gallery-head,.about,.contact{grid-template-columns:1fr}
+  .gallery-text{grid-column:1}
+}
+@media (max-width: 520px){
+  .portrait{max-width:150px}
+  body{font-size:16px}
+  .site-head{padding-block:10px}
+  .site-head ul{gap:2px 14px}
+  .label{grid-template-columns:repeat(2,auto)}
+  .facts div{grid-template-columns:1fr;gap:2px}
+  .work{flex-basis:calc(var(--r) * 150px);max-width:100%}
+}
+
+</style>
+
+</head>
+<body>
+<a class="skip" href="#work">Skip to the work</a>
+
+<header class="site-head">
+  <a class="wordmark" href="#top">Melanie Sy Haller</a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="#figures">Abstract Figures</a></li>
+      <li><a href="#boots">Boots</a></li>
+      <li><a href="#vessels">Vessels</a></li>
+      <li><a href="#tableware">Tableware</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="https://kiso-wares.netlify.app/" target="_blank" rel="noopener">Purchase</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-text">
+      <p class="eyebrow">Artist · New York</p>
+      <h1>Melanie<br>Sy Haller</h1>
+      <p class="lede">Large-scale abstract figures in charcoal, gouache and ink, and ceramics built around casting and surface.</p>
+      <div class="ctas">
+        <a class="cta" href="#work">See the work <span aria-hidden="true">↓</span></a>
+        <a class="cta" href="#about">See Mel <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <figure class="ha"><img src="images/new-25.jpg" alt="Splash, charcoal, liquid frisket, gouache and ink on paper"></figure>
+      <figure class="hb"><img src="images/tableware-nested-bowls-01.jpg" alt="Nested Bowls, Black and White, porcelain with black and salt glaze"></figure>
+      <figure class="hc"><video src="media/boot-rotation.mp4" poster="media/boot-rotation-poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Boot, Decal Patchwork, slip-cast porcelain, rotating view"></video></figure>
+      <figure class="hd"><img src="images/new-47.jpg" alt="Boot, Teal and Grey, slip-cast porcelain"></figure>
+      <figure class="he"><img src="images/new-37.jpg" alt="Patchwork Tray, porcelain with underglaze transfer"></figure>
+      <figure class="hf"><img src="images/new-40.jpg" alt="Three Heads, slip-cast porcelain"></figure>
+    </div>
+  </section>
+
+  <section class="index" id="work" aria-labelledby="work-h">
+    <h2 id="work-h" class="index-h">Galleries</h2>
+    <div class="tiles">
+      <a class="tile" href="#figures"><img src="images/new-24.jpg" alt="" loading="lazy"><span class="tile-name">Abstract Figures</span><span class="tile-media">Charcoal · gouache · ink</span></a>
+      <a class="tile" href="#boots"><img src="images/new-47.jpg" alt="" loading="lazy"><span class="tile-name">Boots</span><span class="tile-media">Slip-cast porcelain and stoneware</span></a>
+      <a class="tile" href="#vessels"><img src="images/new-43.jpg" alt="" loading="lazy"><span class="tile-name">Vessels</span><span class="tile-media">Porcelain and stoneware</span></a>
+      <a class="tile" href="#tableware"><img src="images/tableware-grid-bowl-01.jpg" alt="" loading="lazy"><span class="tile-name">Tableware</span><span class="tile-media">Porcelain and stoneware</span></a>
+    </div>
+  </section>
+
+  <section class="gallery" id="figures" style="--h:380px" aria-labelledby="figures-h">
+    <header class="gallery-head">
+      <h2 id="figures-h">Abstract Figures</h2>
+      <dl class="label">
+        <div><dt>Media</dt><dd>Charcoal · gouache · ink</dd></div>
+        <div><dt>Scale</dt><dd>Most works 4–6 ft</dd></div>
+        <div><dt>Works</dt><dd>7</dd></div>
+      </dl>
+      <p class="gallery-text">Large-scale abstract portraiture. At four to six feet, the figure is closer to life-size than to a page, and each drawing is first masked and washed, then built up, revealed and rebuilt.</p>
+    </header>
+    <div class="rows">
+      <figure class="work" style="--r:0.8819">
+        <button class="work-open" type="button" data-srcs="images/new-24.jpg" data-title="Ballerina" data-medium="Charcoal, masking, and gouache on cold-press paper" data-gallery="0" aria-label="View larger: Ballerina">
+          <img src="images/new-24.jpg" alt="Ballerina. Charcoal, masking, and gouache on cold-press paper." width="1411" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Ballerina</span><span class="m">Charcoal, masking, and gouache on cold-press paper</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:1.0">
+        <button class="work-open" type="button" data-srcs="images/new-25.jpg" data-title="Splash" data-medium="Charcoal, liquid frisket, gouache and ink on paper" data-gallery="0" aria-label="View larger: Splash">
+          <img src="images/new-25.jpg" alt="Splash. Charcoal, liquid frisket, gouache and ink on paper." width="1600" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Splash</span><span class="m">Charcoal, liquid frisket, gouache and ink on paper</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.9294">
+        <button class="work-open" type="button" data-srcs="images/new-22.jpg" data-title="Curl" data-medium="Charcoal, liquid frisket, gouache and ink on paper" data-gallery="0" aria-label="View larger: Curl">
+          <img src="images/new-22.jpg" alt="Curl. Charcoal, liquid frisket, gouache and ink on paper." width="1487" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Curl</span><span class="m">Charcoal, liquid frisket, gouache and ink on paper</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.7881">
+        <button class="work-open" type="button" data-srcs="images/new-23.jpg" data-title="Mother and Child" data-medium="Charcoal, liquid frisket, gouache and ink on paper" data-gallery="0" aria-label="View larger: Mother and Child">
+          <img src="images/new-23.jpg" alt="Mother and Child. Charcoal, liquid frisket, gouache and ink on paper." width="1261" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Mother and Child</span><span class="m">Charcoal, liquid frisket, gouache and ink on paper</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.7236">
+        <button class="work-open" type="button" data-srcs="images/portrait-01.jpg" data-title="Portrait with Raised Hands" data-medium="Charcoal on paper" data-gallery="0" aria-label="View larger: Portrait with Raised Hands">
+          <img src="images/portrait-01.jpg" alt="Portrait with Raised Hands. Charcoal on paper." width="1013" height="1400" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Portrait with Raised Hands</span><span class="m">Charcoal on paper</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:1.0">
+        <button class="work-open" type="button" data-srcs="images/portrait-02.jpg" data-title="Bearing" data-medium="Charcoal, newspaper collage and gouache on paper" data-gallery="0" aria-label="View larger: Bearing">
+          <img src="images/portrait-02.jpg" alt="Bearing. Charcoal, newspaper collage and gouache on paper." width="1400" height="1400" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Bearing</span><span class="m">Charcoal, newspaper collage and gouache on paper</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.6484">
+        <button class="work-open" type="button" data-srcs="images/portrait-diptych.jpg" data-title="Before and After (Diptych)" data-medium="Charcoal and gouache on paper" data-gallery="0" aria-label="View larger: Before and After (Diptych)">
+          <img src="images/portrait-diptych.jpg" alt="Before and After (Diptych). Charcoal and gouache on paper." width="1400" height="2159" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Before and After (Diptych)</span><span class="m">Charcoal and gouache on paper</span></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="gallery" id="boots" style="--h:330px" aria-labelledby="boots-h">
+    <header class="gallery-head">
+      <h2 id="boots-h">Boots</h2>
+      <dl class="label">
+        <div><dt>Media</dt><dd>Slip-cast porcelain and stoneware</dd></div>
+        <div><dt>Scale</dt><dd>Life-size</dd></div>
+        <div><dt>Works</dt><dd>10</dd></div>
+      </dl>
+      <p class="gallery-text">An ankle boot cast from my shoe rack, then made again and again. Each one takes the same form somewhere new: a new cut or seam, handbuilt zippers and grommets, a ribbon threaded through the eyelets. Same mold, different life.</p>
+    </header>
+    <div class="rows">
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-47.jpg" data-title="Boot, Teal and Grey" data-medium="Slip-cast porcelain, glaze" data-gallery="1" aria-label="View larger: Boot, Teal and Grey">
+          <img src="images/new-47.jpg" alt="Boot, Teal and Grey. Slip-cast porcelain, glaze." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Boot, Teal and Grey</span><span class="m">Slip-cast porcelain, glaze</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-50.jpg|images/cast-02.jpg" data-title="Boot, Black and Salt" data-medium="Slip-cast porcelain, high-fire reduction" data-gallery="1" aria-label="View larger: Boot, Black and Salt, 2 views">
+          <img src="images/new-50.jpg" alt="Boot, Black and Salt. Slip-cast porcelain, high-fire reduction." width="1200" height="1600" loading="lazy" decoding="async"><span class="views">2 views</span>
+        </button>
+        <figcaption><span class="t">Boot, Black and Salt</span><span class="m">Slip-cast porcelain, high-fire reduction</span></figcaption>
+      </figure>
+      <figure class="work work-video" style="--r:0.5624">
+        <video src="media/boot-rotation.mp4" poster="media/boot-rotation-poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Boot, Decal Patchwork, rotating view"></video>
+        <figcaption><span class="t">Boot, Decal Patchwork</span><span class="m">Slip-cast porcelain, underglaze transfer, low-fire electric · rotating view</span></figcaption>
+      </figure>
+      <figure class="work work-video" style="--r:0.5625">
+        <video src="media/boot-drip-rotation.mp4" poster="media/boot-drip-rotation-poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Boot, Drip Glaze, rotating view"></video>
+        <figcaption><span class="t">Boot, Drip Glaze</span><span class="m">Multi-colored slip-cast porcelain · rotating view</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.7079">
+        <button class="work-open" type="button" data-srcs="images/cast-01.jpg" data-title="Boot, Bronze" data-medium="Slip-cast porcelain, metallic glaze, low-fire electric" data-gallery="1" aria-label="View larger: Boot, Bronze">
+          <img src="images/cast-01.jpg" alt="Boot, Bronze. Slip-cast porcelain, metallic glaze, low-fire electric." width="991" height="1400" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Boot, Bronze</span><span class="m">Slip-cast porcelain, metallic glaze, low-fire electric</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-49.jpg" data-title="Boot with Navy Ribbon" data-medium="Slip-cast porcelain, glaze, satin ribbon" data-gallery="1" aria-label="View larger: Boot with Navy Ribbon">
+          <img src="images/new-49.jpg" alt="Boot with Navy Ribbon. Slip-cast porcelain, glaze, satin ribbon." width="768" height="1024" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Boot with Navy Ribbon</span><span class="m">Slip-cast porcelain, glaze, satin ribbon</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-45.jpg" data-title="Boot with Gold Ribbon" data-medium="Slip-cast porcelain, glaze, taffeta ribbon" data-gallery="1" aria-label="View larger: Boot with Gold Ribbon">
+          <img src="images/new-45.jpg" alt="Boot with Gold Ribbon. Slip-cast porcelain, glaze, taffeta ribbon." width="768" height="1024" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Boot with Gold Ribbon</span><span class="m">Slip-cast porcelain, glaze, taffeta ribbon</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-39.jpg" data-title="Boot in Bloom" data-medium="Slip-cast porcelain, glaze" data-gallery="1" aria-label="View larger: Boot in Bloom">
+          <img src="images/new-39.jpg" alt="Boot in Bloom. Slip-cast porcelain, glaze." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Boot in Bloom</span><span class="m">Slip-cast porcelain, glaze</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-51.jpg|images/new-44.jpg" data-title="Boot, Greenware" data-medium="Slip-cast porcelain, unfired" data-gallery="1" aria-label="View larger: Boot, Greenware, 2 views">
+          <img src="images/new-51.jpg" alt="Boot, Greenware. Slip-cast porcelain, unfired." width="1200" height="1600" loading="lazy" decoding="async"><span class="views">2 views</span>
+        </button>
+        <figcaption><span class="t">Boot, Greenware</span><span class="m">Slip-cast porcelain, unfired</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/cast-04.jpg|images/new-55.jpg" data-title="On the Wheel" data-medium="Slip-cast porcelain, work in progress" data-gallery="1" aria-label="View larger: On the Wheel, 2 views">
+          <img src="images/cast-04.jpg" alt="On the Wheel. Slip-cast porcelain, work in progress." width="768" height="1024" loading="lazy" decoding="async"><span class="views">2 views</span>
+        </button>
+        <figcaption><span class="t">On the Wheel</span><span class="m">Slip-cast porcelain, work in progress</span></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="gallery" id="vessels" style="--h:300px" aria-labelledby="vessels-h">
+    <header class="gallery-head">
+      <h2 id="vessels-h">Vessels</h2>
+      <dl class="label">
+        <div><dt>Media</dt><dd>Porcelain and stoneware</dd></div>
+        <div><dt>Scale</dt><dd>Vases, bottles, jars and cups</dd></div>
+        <div><dt>Works</dt><dd>14</dd></div>
+      </dl>
+      <p class="gallery-text">Forms treated as canvases: masking tape, stencils, wax and layered glaze, with matte set against gloss and raw against glazed. Some are built from slabs; others are cast from everyday objects and reimagined.</p>
+    </header>
+    <div class="rows">
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-38.jpg" data-title="Flame" data-medium="Hand-built slab porcelain, layered copper and salt glazes" data-gallery="2" aria-label="View larger: Flame">
+          <img src="images/new-38.jpg" alt="Flame. Hand-built slab porcelain, layered copper and salt glazes." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Flame</span><span class="m">Hand-built slab porcelain, layered copper and salt glazes</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-43.jpg" data-title="Grid Vase, Oxblood" data-medium="Slip-cast and handbuilt, white and red porcelain, copper glaze" data-gallery="2" aria-label="View larger: Grid Vase, Oxblood">
+          <img src="images/new-43.jpg" alt="Grid Vase, Oxblood. Slip-cast and handbuilt, white and red porcelain, copper glaze." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Grid Vase, Oxblood</span><span class="m">Slip-cast and handbuilt, white and red porcelain, copper glaze</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-41.jpg" data-title="Grid Vase, Greenware" data-medium="Slip-cast and handbuilt porcelain, unfired" data-gallery="2" aria-label="View larger: Grid Vase, Greenware">
+          <img src="images/new-41.jpg" alt="Grid Vase, Greenware. Slip-cast and handbuilt porcelain, unfired." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Grid Vase, Greenware</span><span class="m">Slip-cast and handbuilt porcelain, unfired</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-46.jpg" data-title="Bottle, Speckle and Ash" data-medium="Slip-cast porcelain, high-fire reduction" data-gallery="2" aria-label="View larger: Bottle, Speckle and Ash">
+          <img src="images/new-46.jpg" alt="Bottle, Speckle and Ash. Slip-cast porcelain, high-fire reduction." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Bottle, Speckle and Ash</span><span class="m">Slip-cast porcelain, high-fire reduction</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:1.0">
+        <button class="work-open" type="button" data-srcs="images/new-31.jpg" data-title="Shoreline" data-medium="Porcelain and stoneware, crawl and layered glaze" data-gallery="2" aria-label="View larger: Shoreline">
+          <img src="images/new-31.jpg" alt="Shoreline. Porcelain and stoneware, crawl and layered glaze." width="1600" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Shoreline</span><span class="m">Porcelain and stoneware, crawl and layered glaze</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-32.jpg" data-title="Cup, Crackle" data-medium="Stoneware, crawl glaze" data-gallery="2" aria-label="View larger: Cup, Crackle">
+          <img src="images/new-32.jpg" alt="Cup, Crackle. Stoneware, crawl glaze." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Cup, Crackle</span><span class="m">Stoneware, crawl glaze</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-52.jpg" data-title="Pair of Cups, Black and Ochre" data-medium="Slip-cast porcelain, layered glaze" data-gallery="2" aria-label="View larger: Pair of Cups, Black and Ochre">
+          <img src="images/new-52.jpg" alt="Pair of Cups, Black and Ochre. Slip-cast porcelain, layered glaze." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Pair of Cups, Black and Ochre</span><span class="m">Slip-cast porcelain, layered glaze</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-29.jpg" data-title="Bottle and Jar" data-medium="Slip-cast porcelain (mold by Angélique Bizet)" data-gallery="2" aria-label="View larger: Bottle and Jar">
+          <img src="images/new-29.jpg" alt="Bottle and Jar. Slip-cast porcelain (mold by Angélique Bizet)." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Bottle and Jar</span><span class="m">Slip-cast porcelain (mold by Angélique Bizet)</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-33.jpg" data-title="Bottle and Jar, Black" data-medium="Slip-cast porcelain (mold by Angélique Bizet)" data-gallery="2" aria-label="View larger: Bottle and Jar, Black">
+          <img src="images/new-33.jpg" alt="Bottle and Jar, Black. Slip-cast porcelain (mold by Angélique Bizet)." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Bottle and Jar, Black</span><span class="m">Slip-cast porcelain (mold by Angélique Bizet)</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-36.jpg" data-title="Bottle and Jar, Rust" data-medium="Slip-cast porcelain (mold by Angélique Bizet)" data-gallery="2" aria-label="View larger: Bottle and Jar, Rust">
+          <img src="images/new-36.jpg" alt="Bottle and Jar, Rust. Slip-cast porcelain (mold by Angélique Bizet)." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Bottle and Jar, Rust</span><span class="m">Slip-cast porcelain (mold by Angélique Bizet)</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-40.jpg" data-title="Three Heads" data-medium="Slip-cast stoneware, glaze and crawl glaze" data-gallery="2" aria-label="View larger: Three Heads">
+          <img src="images/new-40.jpg" alt="Three Heads. Slip-cast stoneware, glaze and crawl glaze." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Three Heads</span><span class="m">Slip-cast stoneware, glaze and crawl glaze</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-26.jpg" data-title="Three Bowls with Dowels" data-medium="Porcelain, bamboo dowels" data-gallery="2" aria-label="View larger: Three Bowls with Dowels">
+          <img src="images/new-26.jpg" alt="Three Bowls with Dowels. Porcelain, bamboo dowels." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Three Bowls with Dowels</span><span class="m">Porcelain, bamboo dowels</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-27.jpg" data-title="Vase with Dowels" data-medium="Handbuilt porcelain, bamboo dowels" data-gallery="2" aria-label="View larger: Vase with Dowels">
+          <img src="images/new-27.jpg" alt="Vase with Dowels. Handbuilt porcelain, bamboo dowels." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Vase with Dowels</span><span class="m">Handbuilt porcelain, bamboo dowels</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-28.jpg" data-title="Cylinder with Dowels" data-medium="Handbuilt porcelain, bamboo dowels" data-gallery="2" aria-label="View larger: Cylinder with Dowels">
+          <img src="images/new-28.jpg" alt="Cylinder with Dowels. Handbuilt porcelain, bamboo dowels." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Cylinder with Dowels</span><span class="m">Handbuilt porcelain, bamboo dowels</span></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="gallery" id="tableware" style="--h:280px" aria-labelledby="tableware-h">
+    <header class="gallery-head">
+      <h2 id="tableware-h">Tableware</h2>
+      <dl class="label">
+        <div><dt>Media</dt><dd>Porcelain and stoneware</dd></div>
+        <div><dt>Scale</dt><dd>Trays, plates and platters</dd></div>
+        <div><dt>Works</dt><dd>9</dd></div>
+      </dl>
+      <p class="gallery-text">Flat surfaces are the most direct canvas of all. Tape resist leaves bare clay where the glaze never reaches; underglaze transfers build a patchwork, piece by piece, like a quilt.</p>
+    </header>
+    <div class="rows">
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/tableware-grid-bowl-01.jpg|images/tableware-grid-bowl-02.jpg" data-title="Grid Bowl, Black and White" data-medium="Porcelain, black and salt glaze" data-gallery="3" aria-label="View larger: Grid Bowl, Black and White, 2 views">
+          <img src="images/tableware-grid-bowl-01.jpg" alt="Grid Bowl, Black and White. Porcelain, black and salt glaze." width="1200" height="1600" loading="lazy" decoding="async"><span class="views">2 views</span>
+        </button>
+        <figcaption><span class="t">Grid Bowl, Black and White</span><span class="m">Porcelain, black and salt glaze</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/tableware-striped-dish-01.jpg" data-title="Striped Dish, Grey" data-medium="Porcelain, black and salt glaze" data-gallery="3" aria-label="View larger: Striped Dish, Grey">
+          <img src="images/tableware-striped-dish-01.jpg" alt="Striped Dish, Grey. Porcelain, black and salt glaze." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Striped Dish, Grey</span><span class="m">Porcelain, black and salt glaze</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/tableware-nested-bowls-01.jpg" data-title="Nested Bowls, Black and White" data-medium="Porcelain, black and salt glaze" data-gallery="3" aria-label="View larger: Nested Bowls, Black and White">
+          <img src="images/tableware-nested-bowls-01.jpg" alt="Nested Bowls, Black and White. Porcelain, black and salt glaze." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Nested Bowls, Black and White</span><span class="m">Porcelain, black and salt glaze</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-37.jpg" data-title="Patchwork Tray" data-medium="Porcelain, underglaze transfer" data-gallery="3" aria-label="View larger: Patchwork Tray">
+          <img src="images/new-37.jpg" alt="Patchwork Tray. Porcelain, underglaze transfer." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Patchwork Tray</span><span class="m">Porcelain, underglaze transfer</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-42.jpg|images/new-48.jpg" data-title="Patchwork Trays" data-medium="Porcelain, underglaze transfer and tape resist" data-gallery="3" aria-label="View larger: Patchwork Trays, 2 views">
+          <img src="images/new-42.jpg" alt="Patchwork Trays. Porcelain, underglaze transfer and tape resist." width="1200" height="1600" loading="lazy" decoding="async"><span class="views">2 views</span>
+        </button>
+        <figcaption><span class="t">Patchwork Trays</span><span class="m">Porcelain, underglaze transfer and tape resist</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/surface-04.jpg" data-title="Tray, Rose and Indigo" data-medium="Porcelain, underglaze transfer and tape resist, low-fire electric" data-gallery="3" aria-label="View larger: Tray, Rose and Indigo">
+          <img src="images/surface-04.jpg" alt="Tray, Rose and Indigo. Porcelain, underglaze transfer and tape resist, low-fire electric." width="768" height="1024" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Tray, Rose and Indigo</span><span class="m">Porcelain, underglaze transfer and tape resist, low-fire electric</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-35.jpg|images/new-54.jpg" data-title="Platter, Crossed Lines" data-medium="Stoneware, tape resist, satin glaze" data-gallery="3" aria-label="View larger: Platter, Crossed Lines, 2 views">
+          <img src="images/new-35.jpg" alt="Platter, Crossed Lines. Stoneware, tape resist, satin glaze." width="1200" height="1600" loading="lazy" decoding="async"><span class="views">2 views</span>
+        </button>
+        <figcaption><span class="t">Platter, Crossed Lines</span><span class="m">Stoneware, tape resist, satin glaze</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:0.75">
+        <button class="work-open" type="button" data-srcs="images/new-30.jpg" data-title="Two Plates, Crossed Lines" data-medium="Stoneware, tape resist, satin glaze" data-gallery="3" aria-label="View larger: Two Plates, Crossed Lines">
+          <img src="images/new-30.jpg" alt="Two Plates, Crossed Lines. Stoneware, tape resist, satin glaze." width="1200" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Two Plates, Crossed Lines</span><span class="m">Stoneware, tape resist, satin glaze</span></figcaption>
+      </figure>
+      <figure class="work" style="--r:1.0">
+        <button class="work-open" type="button" data-srcs="images/new-34.jpg" data-title="Table Setting" data-medium="Porcelain and stoneware, glaze and crawl glaze" data-gallery="3" aria-label="View larger: Table Setting">
+          <img src="images/new-34.jpg" alt="Table Setting. Porcelain and stoneware, glaze and crawl glaze." width="1600" height="1600" loading="lazy" decoding="async">
+        </button>
+        <figcaption><span class="t">Table Setting</span><span class="m">Porcelain and stoneware, glaze and crawl glaze</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-h">
+    <div class="about-bio">
+      <h2 id="about-h">About</h2>
+      <figure class="portrait"><img src="images/portrait-msh-v2.jpg" alt="Melanie Sy Haller smiling, with a waterfront and bell tower behind her." width="900" height="900" loading="lazy"></figure>
+      <p class="bio">Melanie Sy Haller is a Chinese-Filipina artist, born in New York and still based there. Her practice moves between large-scale abstract figurative drawing, in charcoal, gouache and ink, and ceramics built around casting and surface treatments. Most of her drawings measure four to six feet.</p>
+      <dl class="facts">
+        <div><dt>Born</dt><dd>New York</dd></div>
+        <div><dt>Lives and works</dt><dd>New York City</dd></div>
+        <div><dt>Studied and exhibited</dt><dd>New York City · Connecticut · Florence · Paris</dd></div>
+        <div><dt>Media</dt><dd>Charcoal, gouache, ink, porcelain</dd></div>
+      </dl>
+      <div class="kiso">
+        <p class="eyebrow">Ceramics for sale</p>
+        <p>My pottery is sold through <a href="https://kiso-wares.netlify.app/" target="_blank" rel="noopener">KISO Wares</a>, a separate shop I run for my ceramics. Each piece there has its own page with photos, size, material and care notes.</p>
+        <a class="kiso-btn" href="https://kiso-wares.netlify.app/" target="_blank" rel="noopener">Visit KISO Wares <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="statement">
+      <h3>Artist statement</h3>
+      <p>I’ve always related to the world around me through art. Working with my hands, whether with charcoal, ink or clay, is how I explore and inspect.</p>
+      <p>My figurative drawings are large, usually four to six feet, so a portrait becomes a physical act of layering, peeling and rebuilding. I’m drawn less to likeness than to what a figure carries: gesture, weight, the things that don’t show at first glance.</p>
+      <p>In clay, I cast everyday objects and rebuild them with my own take. Across paper and clay, surface is where I spend most of my time: masking, layering, stencils and wax, with opposites set side by side, matte and gloss, raw and glazed, crackle and smooth.</p>
+      <p>I start with a rough plan and almost always leave the studio with something else. My approach to art is quite practical and very fluid. My favorite materials missions are upcycling and recycling, which make up at least 80% of my work.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <div class="contact-intro">
+      <h2 id="contact-h">Contact</h2>
+      <p>For exhibitions, commissions, publications and studio visits.</p>
+      <p class="email"><a href="mailto:melaniesyhaller@gmail.com">melaniesyhaller@gmail.com</a></p>
+      <p class="kiso-line">For purchases, visit <a href="https://kiso-wares.netlify.app/" target="_blank" rel="noopener">KISO Wares</a>, my separate pottery shop.</p>
+    </div>
+    <form class="form" id="contact-form" novalidate>
+      <div class="field"><label for="cf-name">Name</label><input id="cf-name" name="name" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="cf-email">Email</label><input id="cf-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="cf-msg">Message</label><textarea id="cf-msg" name="message" rows="5" required></textarea></div>
+      <div class="form-foot">
+        <button type="submit" class="send">Write to Melanie</button>
+        <p class="hint" id="cf-status" role="status">Opens your email app with your message ready to send.</p>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <span>© 2026 Melanie Sy Haller</span>
+  <span>All works © the artist. Images may not be reproduced without permission.</span>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Artwork viewer">
+  <div class="lb-inner">
+    <img id="lb-img" alt="">
+    <div class="lb-bar">
+      <p class="lb-cap"><span class="t" id="lb-title"></span><span class="m" id="lb-medium"></span></p>
+      <div class="lb-controls">
+        <button type="button" id="lb-prev" aria-label="Previous work">←</button>
+        <span id="lb-count" class="lb-count"></span>
+        <button type="button" id="lb-next" aria-label="Next work">→</button>
+        <button type="button" id="lb-close" aria-label="Close viewer">Close</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<script>
+const EMAIL = "melaniesyhaller@gmail.com";
+(function(){
+  const works = Array.from(document.querySelectorAll('.work-open'));
+  const dlg = document.getElementById('lightbox');
+  const img = document.getElementById('lb-img');
+  const ttl = document.getElementById('lb-title');
+  const med = document.getElementById('lb-medium');
+  const cnt = document.getElementById('lb-count');
+  let set = [], i = 0, opener = null;
+
+  function show(){
+    const f = set[i];
+    img.src = f.src;
+    img.alt = f.title + '. ' + f.medium + '.';
+    ttl.textContent = f.title;
+    med.textContent = f.medium + (f.views > 1 ? '  ·  view ' + f.view + ' of ' + f.views : '');
+    cnt.textContent = (i + 1) + ' / ' + set.length;
+  }
+  function frames(b){
+    const srcs = (b.dataset.srcs || '').split('|').filter(Boolean);
+    return srcs.map((src, n) => ({
+      src, title: b.dataset.title, medium: b.dataset.medium,
+      view: n + 1, views: srcs.length, btn: b
+    }));
+  }
+  function open(b){
+    opener = b;
+    set = [];
+    works.filter(w => w.dataset.gallery === b.dataset.gallery).forEach(w => {
+      if (w === b) i = set.length;
+      set = set.concat(frames(w));
+    });
+    show();
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+  }
+  function step(d){ i = (i + d + set.length) % set.length; show(); }
+  function close(){ dlg.close ? dlg.close() : dlg.removeAttribute('open'); }
+
+  works.forEach(b => b.addEventListener('click', () => open(b)));
+  document.getElementById('lb-prev').addEventListener('click', () => step(-1));
+  document.getElementById('lb-next').addEventListener('click', () => step(1));
+  document.getElementById('lb-close').addEventListener('click', close);
+  dlg.addEventListener('close', () => { if (opener) opener.focus(); });
+  dlg.addEventListener('click', e => { if (e.target === dlg || e.target.classList.contains('lb-inner')) close(); });
+  document.addEventListener('keydown', e => {
+    if (!dlg.open) return;
+    if (e.key === 'ArrowRight') step(1);
+    if (e.key === 'ArrowLeft') step(-1);
+  });
+
+  // Contact form: composes an email in the visitor's email app
+  const form = document.getElementById('contact-form');
+  const status = document.getElementById('cf-status');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const name = form.elements.name.value.trim();
+    const from = form.elements.email.value.trim();
+    const msg = form.elements.message.value.trim();
+    if (!name || !from || !msg) {
+      status.textContent = 'Please add your name, email and a message.';
+      status.classList.add('err');
+      return;
+    }
+    status.classList.remove('err');
+    const subject = 'Message from ' + name + ' via melaniesyhaller website';
+    const bodyText = msg + '\n\n— ' + name + '\n' + from;
+    window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(bodyText);
+    status.textContent = 'Your email app should open with the message ready. If it doesn’t, write to ' + EMAIL + '.';
+  });
+})();
+
+</script>
+</body>
+</html>
