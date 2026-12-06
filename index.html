@@ -170,6 +170,11 @@ main > section{max-width:var(--max);margin-inline:auto}
 .kiso-btn:hover{background:var(--ink);color:var(--ground)}
 .kiso-line{margin-top:18px;color:var(--graphite)}
 
+.beta{display:inline-block;font-family:var(--mono);font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:2px 6px;vertical-align:2px;margin-left:5px;white-space:nowrap}
+.nav-beta{display:inline-flex;align-items:center}
+.beta-note{font-size:.82rem;color:var(--graphite);margin-top:2px}
+
 /* responsive */
 @media (max-width: 900px){
   .hero{grid-template-columns:1fr;align-items:start}
@@ -202,7 +207,7 @@ main > section{max-width:var(--max);margin-inline:auto}
       <li><a href="#vessels">Vessels</a></li>
       <li><a href="#tableware">Tableware</a></li>
       <li><a href="#about">About</a></li>
-      <li><a href="https://kiso-wares.netlify.app/" target="_blank" rel="noopener">Purchase</a></li>
+      <li><a class="nav-beta" href="https://kiso-wares.netlify.app/" target="_blank" rel="noopener">Purchase <span class="beta">Beta</span></a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -435,10 +440,10 @@ main > section{max-width:var(--max);margin-inline:auto}
         <figcaption><span class="t">Bottle and Jar, Rust</span><span class="m">Slip-cast porcelain (mold by Angélique Bizet)</span></figcaption>
       </figure>
       <figure class="work" style="--r:0.75">
-        <button class="work-open" type="button" data-srcs="images/new-40.jpg" data-title="Three Heads" data-medium="Slip-cast stoneware, glaze and crawl glaze" data-gallery="2" aria-label="View larger: Three Heads">
-          <img src="images/new-40.jpg" alt="Three Heads. Slip-cast stoneware, glaze and crawl glaze." width="1200" height="1600" loading="lazy" decoding="async">
+        <button class="work-open" type="button" data-srcs="images/new-40.jpg" data-title="Three Heads" data-medium="Slip-cast porcelain, glaze and crawl glaze" data-gallery="2" aria-label="View larger: Three Heads">
+          <img src="images/new-40.jpg" alt="Three Heads. Slip-cast porcelain, glaze and crawl glaze." width="1200" height="1600" loading="lazy" decoding="async">
         </button>
-        <figcaption><span class="t">Three Heads</span><span class="m">Slip-cast stoneware, glaze and crawl glaze</span></figcaption>
+        <figcaption><span class="t">Three Heads</span><span class="m">Slip-cast porcelain, glaze and crawl glaze</span></figcaption>
       </figure>
       <figure class="work" style="--r:0.75">
         <button class="work-open" type="button" data-srcs="images/new-26.jpg" data-title="Three Bowls with Dowels" data-medium="Porcelain, bamboo dowels" data-gallery="2" aria-label="View larger: Three Bowls with Dowels">
@@ -540,9 +545,10 @@ main > section{max-width:var(--max);margin-inline:auto}
         <div><dt>Media</dt><dd>Charcoal, gouache, ink, porcelain</dd></div>
       </dl>
       <div class="kiso">
-        <p class="eyebrow">Ceramics for sale</p>
+        <p class="eyebrow">Ceramics for sale <span class="beta">Beta</span></p>
         <p>My pottery is sold through <a href="https://kiso-wares.netlify.app/" target="_blank" rel="noopener">KISO Wares</a>, a separate shop I run for my ceramics. Each piece there has its own page with photos, size, material and care notes.</p>
         <a class="kiso-btn" href="https://kiso-wares.netlify.app/" target="_blank" rel="noopener">Visit KISO Wares <span aria-hidden="true">↗</span></a>
+        <p class="beta-note">KISO Wares is in beta and launching soon — the shop is still filling up.</p>
       </div>
     </div>
     <div class="statement">
@@ -559,7 +565,7 @@ main > section{max-width:var(--max);margin-inline:auto}
       <h2 id="contact-h">Contact</h2>
       <p>For exhibitions, commissions, publications and studio visits.</p>
       <p class="email"><a href="mailto:melaniesyhaller@gmail.com">melaniesyhaller@gmail.com</a></p>
-      <p class="kiso-line">For purchases, visit <a href="https://kiso-wares.netlify.app/" target="_blank" rel="noopener">KISO Wares</a>, my separate pottery shop.</p>
+      <p class="kiso-line">For purchases, visit <a href="https://kiso-wares.netlify.app/" target="_blank" rel="noopener">KISO Wares</a>, my separate pottery shop. In beta, launching soon.</p>
     </div>
     <form class="form" id="contact-form" novalidate>
       <div class="field"><label for="cf-name">Name</label><input id="cf-name" name="name" type="text" autocomplete="name" required></div>
